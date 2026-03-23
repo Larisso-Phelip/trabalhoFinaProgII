@@ -1,0 +1,7 @@
+public enum EstadoImovel {
+    DISPONIVEL_LOCACAO,
+    DISPONIVEL_VENDA,
+    DISPONIVEL_VENDA_ALUGUEL,
+    VENDIDO,
+    LOCADO,
+}
